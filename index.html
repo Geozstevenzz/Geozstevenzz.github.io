@@ -661,6 +661,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   // pinned split with scale and fade on the scrolling terms
   var mm=gsap.matchMedia();
   mm.add('(min-width:861px)',function(){
+    if(!document.querySelector('.pin-grid'))return; // the /work/ copy has no founder section
     ScrollTrigger.create({trigger:'.pin-grid',start:'top 110px',end:function(){return '+='+(document.querySelector('.terms').offsetHeight-document.querySelector('.pin-left').offsetHeight)},pin:'.pin-left',pinSpacing:false});
     gsap.utils.toArray('.term').forEach(function(t){
       gsap.fromTo(t,{scale:.88,opacity:.35},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:t,start:'top 95%',end:'top 55%',scrub:true}});

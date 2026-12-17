@@ -246,7 +246,6 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   <a class="link" href="#work">Work</a>
   <a class="link" href="#process">Process</a>
   <a class="link" href="#marketing">Marketing</a>
-  <a class="link" href="#founder">Technical founder</a>
   <a class="cta" href="#contact">Start a build</a>
 </header>
 
@@ -567,30 +566,6 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
     </div>
   </section>
 
-  <section class="chapter" id="founder">
-    <div class="wrap pin-grid">
-      <div class="pin-left">
-        <h2>Or bring me in as your technical founder.</h2>
-        <p>If you would rather share ownership than pay the full cost in cash, I can take equity in the product and lower the cash price. We agree the numbers together before any work starts.</p>
-        <a class="btn btn-primary" href="#contact">Talk about equity</a>
-      </div>
-      <div class="terms">
-        <article class="term dark">
-          <h3>Equity never goes above 25%</h3>
-          <p>We agree the exact share before any work starts. The most I will take in any product is 25%.</p>
-        </article>
-        <article class="term">
-          <h3>Only for builds that include an app</h3>
-          <p>Equity works for builds that include an app. A website on its own is a cash build.</p>
-        </article>
-        <article class="term">
-          <h3>The timeline does not change</h3>
-          <p>A founder build takes the same time as a cash build.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="contact chapter" id="contact">
     <div class="wrap">
       <h2>Tell me what you want built.</h2>
@@ -661,6 +636,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   // pinned split with scale and fade on the scrolling terms
   var mm=gsap.matchMedia();
   mm.add('(min-width:861px)',function(){
+    if(!document.querySelector('.pin-grid'))return; // the /work/ copy has no founder section
     ScrollTrigger.create({trigger:'.pin-grid',start:'top 110px',end:function(){return '+='+(document.querySelector('.terms').offsetHeight-document.querySelector('.pin-left').offsetHeight)},pin:'.pin-left',pinSpacing:false});
     gsap.utils.toArray('.term').forEach(function(t){
       gsap.fromTo(t,{scale:.88,opacity:.35},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:t,start:'top 95%',end:'top 55%',scrub:true}});
