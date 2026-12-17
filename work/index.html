@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>George Ndirangu | App and web developer, Kenya</title>
+<meta name="description" content="Full stack developer in Kenya with 10 years of experience. Ten live products, five of them my own businesses. Mobile apps, websites and backends.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="George Ndirangu | App and web developer">
+<meta property="og:description" content="Ten live products, five of them my own businesses. Mobile apps, websites and backends.">
+<meta property="og:image" content="https://geozstevenzz.github.io/assets/og.jpg">
+<meta property="og:url" content="https://geozstevenzz.github.io/work/">
+<meta name="robots" content="noindex">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ECEEE8;
+  --paper-2:#E1E4DC;
+  --ink:#121A17;
+  --ink-soft:#4B5651;
+  --cobalt:#1F3DE0;
+  --maize:#F2C230;
+  --navy:#0C1440;
+  --line:rgba(18,26,23,.14);
+  --wrap:72rem;
+  --gutter:clamp(1.25rem,4vw,3rem);
+  --chapter:clamp(6rem,14vw,12rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Geist",system-ui,sans-serif;font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+main{overflow-x:hidden;width:100%;max-width:100%}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.wrap.wide{max-width:84rem}
+.chapter{padding-block:var(--chapter)}
+
+/* nav: hides while scrolling down so it never sits over content */
+.nav{transition:transform .35s ease,opacity .35s ease}
+.nav.nav-hidden{transform:translate(-50%,-160%);opacity:0;pointer-events:none}
+.nav{position:fixed;top:1rem;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:.25rem;padding:.4rem .4rem .4rem 1.1rem;border-radius:999px;background:rgba(236,238,232,.78);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid var(--line);box-shadow:0 10px 30px -18px rgba(12,20,64,.45);max-width:calc(100vw - 1.5rem)}
+.nav-name{font-weight:650;letter-spacing:-.01em;text-decoration:none;margin-right:.75rem;white-space:nowrap}
+.nav a.link{text-decoration:none;font-size:.95rem;padding:.5rem .8rem;border-radius:999px;color:var(--ink-soft);white-space:nowrap;transition:background .2s,color .2s}
+.nav a.link:hover{background:var(--paper-2);color:var(--ink)}
+.nav a.cta{text-decoration:none;font-size:.95rem;font-weight:600;padding:.55rem 1.05rem;border-radius:999px;background:var(--ink);color:var(--paper);white-space:nowrap}
+@media (max-width:720px){.nav a.link{display:none}.nav{padding-left:1rem}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;transition:transform .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--cobalt);color:#fff}
+.btn-primary:hover{background:#1730b8}
+.btn-quiet{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn-quiet:hover{background:var(--ink);color:var(--paper)}
+.btn-maize{background:var(--maize);color:var(--ink)}
+.btn-ghost-light{color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.btn-ghost-light:hover{background:#fff;color:var(--navy)}
+
+/* hero */
+.hero{position:relative;padding-top:clamp(8rem,16vw,12rem);padding-bottom:var(--chapter)}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(31,61,224,.16),rgba(242,194,48,.10) 55%,transparent 72%);filter:blur(20px);pointer-events:none}
+.hero h1{position:relative;font-size:clamp(2.3rem,4.6vw,5rem);line-height:1.04;letter-spacing:-.045em;font-weight:620;max-width:72rem}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line > span{display:block}
+.pill{display:inline-block;width:1.9em;height:.78em;border-radius:999px;background-size:cover;background-position:left top;vertical-align:baseline;margin:0 .12em;transform:translateY(.06em);box-shadow:inset 0 0 0 1px rgba(18,26,23,.2)}
+.hero-split{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,6vw,6rem);margin-top:clamp(2.5rem,5vw,4.5rem);align-items:start}
+.hero-copy p{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.5;color:var(--ink-soft);max-width:30rem}
+.hero-copy p strong{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.fan{position:relative;aspect-ratio:16/11;margin-top:.5rem}
+.frame{position:absolute;width:74%;border-radius:14px;overflow:hidden;background:#fff;border:1px solid rgba(18,26,23,.18);box-shadow:0 30px 60px -30px rgba(12,20,64,.55)}
+.frame::before{content:"";display:block;height:22px;background:linear-gradient(#f4f5f1,#e6e8e1);border-bottom:1px solid rgba(18,26,23,.12)}
+.frame img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:left top}
+.frame.f1{left:0;top:16%;transform:rotate(-4deg);z-index:1}
+.frame.f2{right:0;top:0;transform:rotate(3deg);z-index:2}
+.frame.f3{left:14%;bottom:0;transform:rotate(-1deg);z-index:3}
+@media (max-width:860px){.hero-split{grid-template-columns:1fr}.fan{aspect-ratio:16/12}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);padding-block:1.4rem;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:3.5rem;padding-right:3.5rem;will-change:transform}
+.marquee-track span{font-size:clamp(1.6rem,3.4vw,2.9rem);font-weight:560;letter-spacing:-.035em}
+.marquee-track span:nth-child(even){color:transparent;-webkit-text-stroke:1.2px var(--ink)}
+
+/* section heads */
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2rem 4rem;align-items:end;margin-bottom:clamp(2.5rem,5vw,4.5rem)}
+.head h2{font-size:clamp(2rem,4.2vw,3.75rem);line-height:1.05;letter-spacing:-.04em;font-weight:620}
+.head p{color:var(--ink-soft);max-width:28rem}
+@media (max-width:860px){.head{grid-template-columns:1fr}}
+
+/* accordion */
+.slices{display:flex;gap:.6rem;height:min(78vh,640px)}
+.slice{position:relative;flex:1 1 0;min-width:0;border-radius:20px;overflow:hidden;cursor:pointer;background:var(--ink);color:#fff;transition:flex-grow .7s cubic-bezier(.2,.8,.2,1)}
+.slice.is-open{flex-grow:7;cursor:default}
+.slice > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;opacity:.42;filter:saturate(.75);transition:opacity .7s,transform .9s ease-out,filter .7s}
+.slice:hover > img{transform:scale(1.04)}
+.slice.is-open > img{opacity:1;filter:none;transform:none}
+.slice::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,23,0) 8%,rgba(18,26,23,.9) 32%,rgba(18,26,23,.98) 55%);opacity:0;transition:opacity .6s}
+.slice.is-open::after{opacity:1}
+.slice-tab{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;justify-content:center;padding-bottom:1.5rem;background:none;border:0;color:#fff;font:inherit;cursor:pointer;transition:opacity .3s}
+.slice-tab span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:1.15rem;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.slice.is-open .slice-tab{opacity:0;pointer-events:none}
+.slice-body{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:clamp(1.25rem,2.4vw,2.25rem);opacity:0;transform:translateY(14px);transition:opacity .35s,transform .5s;pointer-events:none;width:min(100%,46rem)}
+.slice.is-open .slice-body{opacity:1;transform:none;transition-delay:.25s;pointer-events:auto}
+.slice-body h3{font-size:clamp(1.6rem,2.6vw,2.4rem);letter-spacing:-.035em;line-height:1.1;font-weight:620}
+.slice-body p{margin-top:.6rem;color:rgba(255,255,255,.86);max-width:36rem}
+.built{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 0;padding:0;list-style:none}
+.built li{font-size:.875rem;font-weight:550;padding:.3rem .7rem;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.slice-body p.stack-line{margin-top:.85rem;font-size:.92rem;color:rgba(255,255,255,.7)}
+.visit{display:inline-block;margin-top:1.1rem;font-weight:600;color:var(--maize);text-underline-offset:4px}
+.role{display:inline-block;margin-bottom:.55rem;font-size:.78rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--maize)}
+.stores{display:flex;flex-wrap:wrap;gap:.35rem 1rem;margin-top:.8rem;font-size:.9rem}
+.stores a{color:#fff;font-weight:550;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:4px}
+.stores a:hover{text-decoration-color:#fff}
+.stores .pending{color:rgba(255,255,255,.7);font-style:italic}
+@media (max-width:860px){
+  .slices{flex-direction:column;height:auto;gap:1rem}
+  .slice{flex:none;cursor:default;display:flex;flex-direction:column}
+  .slice > img{position:relative;opacity:1;filter:none;height:auto;aspect-ratio:16/10}
+  .slice::after{display:none}
+  .slice-tab{display:none}
+  .slice-body{position:relative;opacity:1;transform:none;pointer-events:auto}
+}
+
+/* play store proof */
+.proof{margin-top:clamp(3.5rem,7vw,6rem)}
+.proof-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.25rem 4rem;align-items:end;margin-bottom:clamp(1.75rem,3vw,2.75rem)}
+.proof-head h3{font-size:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.035em;line-height:1.08;font-weight:620}
+.proof-head p{color:var(--ink-soft);max-width:28rem}
+.proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.listing{display:block;text-decoration:none;border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(12,20,64,.5)}
+.listing-shot{overflow:hidden;border-bottom:1px solid var(--line)}
+.listing-shot img{width:100%;height:auto;transition:transform .7s ease-out}
+.listing:hover .listing-shot img{transform:scale(1.03)}
+.listing-cap{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;padding:1.1rem 1.4rem}
+.listing-cap b{font-weight:620;letter-spacing:-.01em}
+.listing-cap span{color:var(--cobalt);font-weight:600;font-size:.95rem}
+@media (max-width:860px){.proof-head,.proof-grid{grid-template-columns:1fr}}
+
+/* stack */
+.stack{margin-top:clamp(3.5rem,7vw,6rem);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2rem 4rem;border-top:1px solid var(--line);padding-top:clamp(2rem,4vw,3rem)}
+.stack h3{font-size:clamp(1.5rem,2.6vw,2.2rem);letter-spacing:-.035em;line-height:1.1;font-weight:620;max-width:16rem}
+.stack-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem;margin:0}
+.stack-groups dt{font-weight:620;letter-spacing:-.01em}
+.stack-groups dd{margin:.35rem 0 0;color:var(--ink-soft)}
+@media (max-width:860px){.stack{grid-template-columns:1fr}.stack-groups{grid-template-columns:1fr}}
+
+/* scrub statement */
+.statement{padding-block:var(--chapter)}
+.statement p{font-size:clamp(1.7rem,3.9vw,3.4rem);line-height:1.16;letter-spacing:-.035em;font-weight:560;max-width:62rem}
+
+/* founder pin */
+.pin-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.pin-left h2{font-size:clamp(2rem,4.2vw,3.75rem);line-height:1.05;letter-spacing:-.04em;font-weight:620}
+.pin-left p{margin-top:1.25rem;color:var(--ink-soft);max-width:26rem}
+.pin-left .btn{margin-top:2rem}
+.terms{display:flex;flex-direction:column;gap:1.25rem}
+.term{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,3vw,2.75rem);transform-origin:center top}
+.term h3{font-size:clamp(1.35rem,2.2vw,1.9rem);letter-spacing:-.03em;line-height:1.15;font-weight:620}
+.term p{margin-top:.75rem;color:var(--ink-soft);max-width:34rem}
+.term.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.term.dark p{color:rgba(236,238,232,.75)}
+table.swap{width:100%;border-collapse:collapse;margin-top:1.25rem;font-variant-numeric:tabular-nums}
+.swap th{font-weight:550;font-size:.9rem;color:var(--ink-soft);text-align:left;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.swap td{padding:.9rem 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.swap td:nth-child(n+2),.swap th:nth-child(n+2){text-align:right;white-space:nowrap;padding-left:1rem}
+.swap s{color:var(--ink-soft)}
+.swap td:last-child{font-weight:650;font-size:1.15rem}
+.swap tr:last-child td{border-bottom:0}
+.swap .off td{color:var(--ink-soft);font-weight:400;font-size:1rem}
+@media (max-width:860px){.pin-grid{grid-template-columns:1fr}}
+
+/* marketing */
+.mk-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:2.5rem}
+.mk{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,3vw,2.5rem)}
+.mk h3{font-size:clamp(1.25rem,2vw,1.6rem);letter-spacing:-.03em;line-height:1.15;font-weight:620}
+.mk p{margin-top:.7rem;color:var(--ink-soft)}
+.accounts{margin-top:2.5rem}
+.accounts h3{font-size:1rem;font-weight:600;color:var(--ink-soft)}
+.acc-list{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.acc-list a{text-decoration:none;font-size:.95rem;padding:.55rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);white-space:nowrap}
+.acc-list a:hover{background:var(--ink);color:var(--paper)}
+.acc-list small{color:var(--ink-soft);margin-left:.35rem}
+.acc-list a:hover small{color:rgba(236,238,232,.7)}
+@media (max-width:860px){.mk-grid,.mk-grid.three{grid-template-columns:1fr}}
+
+/* process */
+.steps{list-style:none;padding:0;margin:2.5rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;counter-reset:step}
+.steps li{counter-increment:step;background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,3vw,2.25rem) clamp(1.5rem,3vw,2.25rem) clamp(1.5rem,3vw,2.25rem) 5.25rem;position:relative}
+.steps li::before{content:counter(step,decimal-leading-zero);position:absolute;left:clamp(1.5rem,3vw,2.25rem);top:clamp(1.5rem,3vw,2.25rem);font-weight:650;font-size:1.05rem;color:var(--paper);background:var(--ink);border-radius:999px;width:2.4rem;height:2.4rem;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.steps h3{font-size:clamp(1.15rem,1.8vw,1.4rem);letter-spacing:-.025em;line-height:1.2;font-weight:620}
+.steps p{margin-top:.55rem;color:var(--ink-soft)}
+.steps .tag{display:inline-block;margin-left:.4rem;font-size:.75rem;font-weight:600;padding:.15rem .55rem;border-radius:999px;background:var(--paper-2);color:var(--ink-soft);vertical-align:middle;letter-spacing:0}
+@media (max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--cobalt);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-12vw;bottom:-22vw;width:55vw;height:55vw;border-radius:50%;background:radial-gradient(closest-side,rgba(242,194,48,.5),transparent 70%);pointer-events:none}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(2.6rem,8.2vw,8rem);line-height:.96;letter-spacing:-.055em;font-weight:640;max-width:14ch}
+.contact p{margin-top:1.75rem;font-size:clamp(1.1rem,1.5vw,1.3rem);max-width:34rem;color:rgba(255,255,255,.88)}
+.contact .hero-actions{margin-top:2.5rem}
+.contact p.company{margin-top:1rem;font-size:1rem;color:rgba(255,255,255,.75)}
+footer{background:var(--ink);color:rgba(236,238,232,.7);padding-block:2.5rem;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+footer a{text-decoration:none;color:var(--paper)}
+footer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slice,.slice > img,.slice-body,.btn,.rate{transition:none}}
+/* key features rail */
+.kf{position:absolute;top:0;right:0;bottom:0;z-index:5;display:flex;flex-direction:column;justify-content:center;gap:.45rem;padding:.75rem .7rem;background:linear-gradient(270deg,rgba(18,26,23,.85),rgba(18,26,23,0));opacity:0;pointer-events:none;transition:opacity .35s}
+.slice.is-open .kf{opacity:1;pointer-events:auto;transition-delay:.3s}
+.kf h4{writing-mode:vertical-rl;transform:rotate(180deg);align-self:center;margin:0 0 .5rem;font-size:.75rem;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--maize)}
+.kf ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.kf li{position:relative;display:flex;justify-content:flex-end}
+.kf .dot{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);font:inherit;font-weight:650;font-size:.8rem;color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.kf li.on .dot,.kf .dot:focus-visible{background:var(--maize);color:var(--ink);border-color:var(--maize);outline:none}
+.kf .fly{position:absolute;right:50px;top:50%;transform:translateY(-50%);width:260px;padding:.9rem 1rem;border-radius:14px;background:#fff;color:var(--ink);box-shadow:0 18px 40px -18px rgba(0,0,0,.6);display:none}
+.kf li.on .fly{display:block}
+.kf .fly b{display:block;font-size:.95rem;line-height:1.25}
+.kf .fly span{display:block;margin-top:.3rem;font-size:.85rem;color:var(--ink-soft);line-height:1.4}
+.slice.is-open .slice-body{width:min(calc(100% - 70px),46rem)}
+@media (max-width:860px){
+  .kf{position:relative;opacity:1;pointer-events:auto;background:none;padding:0 clamp(1.25rem,2.4vw,2.25rem) 1.5rem;display:block}
+  .kf h4{writing-mode:horizontal-tb;transform:none;margin:0 0 .6rem}
+  .kf ol{gap:.6rem}
+  .kf li{justify-content:flex-start;gap:.75rem}
+  .kf .dot{flex:none;width:30px;height:30px;font-size:.72rem;cursor:default}
+  .kf .fly{position:static;transform:none;display:block;width:auto;padding:0;background:none;color:#fff;box-shadow:none}
+  .kf .fly span{color:rgba(255,255,255,.75)}
+  .slice.is-open .slice-body{width:100%}
+}
+</style>
+</head>
+<body>
+<header class="nav" aria-label="Primary">
+  <a class="nav-name" href="#top">George Ndirangu</a>
+  <a class="link" href="#work">Work</a>
+  <a class="link" href="#process">Process</a>
+  <a class="link" href="#marketing">Marketing</a>
+  <a class="link" href="#founder">Technical founder</a>
+  <a class="cta" href="#contact">Start a build</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap wide">
+      <h1 aria-label="I build your app, its website and the backend behind them.">
+        <span class="line" aria-hidden="true"><span>I build your app, <i class="pill" style="background-image:url(../assets/parzo.jpg)"></i> its website</span></span>
+        <span class="line" aria-hidden="true"><span>and the backend <i class="pill" style="background-image:url(../assets/imani.jpg)"></i> behind them.</span></span>
+      </h1>
+      <div class="hero-split">
+        <div class="hero-copy">
+          <p><strong>I'm George Ndirangu, a full stack developer in Kenya with 10 years of experience.</strong> Ten of my products are live today, from a carpool app to home nursing bookings and rent cover for tenants. I founded five of them: MamaFua, WorkRyde, Parzo, Wallart Kenya and Arabesque Kenya. Tell me what you need and we can go from there.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">Look at the work</a>
+            <a class="btn btn-quiet" href="https://github.com/Geozstevenzz" target="_blank" rel="noopener">My GitHub</a>
+          </div>
+        </div>
+        <div class="fan" aria-hidden="true">
+          <div class="frame f1"><img src="../assets/chamaclub.jpg" alt="" width="1280" height="800"></div>
+          <div class="frame f2"><img src="../assets/mamafua.jpg" alt="" width="1280" height="800"></div>
+          <div class="frame f3"><img src="../assets/workryde.jpg" alt="" width="1280" height="800"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>mamafua.co.ke</span><span>workryde.com</span><span>parzoapp.com</span><span>chamaclub.com</span><span>kenyantesters.com</span><span>imanievents.com</span><span>sourced-care.com</span><span>kodia.co.ke</span><span>wallartkenya.co.ke</span><span>arabesque.co.ke</span>
+    </div>
+  </div>
+
+  <section class="chapter" id="work">
+    <div class="wrap">
+      <div class="head">
+        <h2>Ten products, all live, all built end to end.</h2>
+        <p>Each one is a real business with real users. Open a panel to see what it does and which parts I built.</p>
+      </div>
+      <div class="slices">
+        <article class="slice is-open">
+          <img src="../assets/mamafua.jpg" alt="MamaFua home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show MamaFua"><span>MamaFua</span></button>
+          <div class="slice-body">
+            <span class="role">Founder and developer</span>
+            <h3>MamaFua</h3>
+            <p>Home services booking across Kenya. Customers book verified cleaners, plumbers, electricians and nannies, pay a deposit and track the job.</p>
+            <ul class="built"><li>Website</li><li>Customer app</li><li>Business app</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Flutter, Laravel (PHP), React, Vite, Tailwind CSS</p>
+            <a class="visit" href="https://mamafua.co.ke" target="_blank" rel="noopener">Visit mamafua.co.ke</a>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.mamafua.customer" target="_blank" rel="noopener">Customer app on Google Play</a><a href="https://apps.apple.com/ke/app/mama-fua/id1600007400" target="_blank" rel="noopener">Customer app on the App Store</a><a href="https://play.google.com/store/apps/details?id=com.mamafua.vendor" target="_blank" rel="noopener">Business app on Google Play</a><a href="https://apps.apple.com/ke/app/mama-fua-business/id1600007362" target="_blank" rel="noopener">Business app on the App Store</a></div>
+          </div>
+          <aside class="kf" aria-label="MamaFua key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Bookings and scheduling">01</button><div class="fly"><b>Bookings and scheduling</b><span>Customers book cleaning, laundry, nanny and caregiver services by date and time slot, set up recurring orders, and reschedule when plans change.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa, card and wallet payments">02</button><div class="fly"><b>M-Pesa, card and wallet payments</b><span>Customers pay by M-Pesa STK push, Paystack or wallet credit. Admins confirm payments, issue refunds and pay vendors through M-Pesa B2C.</span></div></li><li><button class="dot" type="button" aria-label="Navigation to the job">03</button><div class="fly"><b>Navigation to the job</b><span>Vendors get a mapped route to the customer&#x27;s address. On KeyCollect bookings, the vendor&#x27;s GPS points are logged to confirm arrival.</span></div></li><li><button class="dot" type="button" aria-label="Vendor onboarding and training">04</button><div class="fly"><b>Vendor onboarding and training</b><span>Vendors register with ID and certification documents. Admins approve each one, and paid training groups prepare vendors before they take orders.</span></div></li><li><button class="dot" type="button" aria-label="Vendor risk monitoring">05</button><div class="fly"><b>Vendor risk monitoring</b><span>A scheduled risk score moves vendors through watch, warning, probation and ban levels. Device fingerprints flag banned users who sign up again.</span></div></li><li><button class="dot" type="button" aria-label="Suspend, ban and offboard">06</button><div class="fly"><b>Suspend, ban and offboard</b><span>Admins suspend, block or shadow-ban accounts and put them under observation. A vendor can be removed only when they have no live orders.</span></div></li><li><button class="dot" type="button" aria-label="Admin permissions and audit trail">07</button><div class="fly"><b>Admin permissions and audit trail</b><span>Role-based permissions control each admin panel, and every configuration change is logged with the name of the admin who made it.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/workryde.jpg" alt="WorkRyde home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show WorkRyde"><span>WorkRyde</span></button>
+          <div class="slice-body">
+            <span class="role">Founder and developer</span>
+            <h3>WorkRyde</h3>
+            <p>Carpooling for people with a verified work email. Drivers share the stops on their commute. Riders book a seat and pay from an in-app wallet.</p>
+            <ul class="built"><li>Website</li><li>App</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Flutter, Firebase, Cloud Functions in TypeScript, Google Maps</p>
+            <a class="visit" href="https://workryde.com" target="_blank" rel="noopener">Visit workryde.com</a>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.workryde.app" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/ke/app/workryde-carpool-to-work/id6781560036" target="_blank" rel="noopener">App Store</a></div>
+          </div>
+          <aside class="kf" aria-label="WorkRyde key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Workplace verification">01</button><div class="fly"><b>Workplace verification</b><span>Users verify by phone OTP, work email or LinkedIn and add selfie and vehicle photos, which admins review before approving.</span></div></li><li><button class="dot" type="button" aria-label="Scheduled and on-demand bookings">02</button><div class="fly"><b>Scheduled and on-demand bookings</b><span>Drivers post commutes and riders book seats. Riders can also join recurring carpool groups, subscribe to a route, or hail a nearby live driver.</span></div></li><li><button class="dot" type="button" aria-label="Real-time ride tracking">03</button><div class="fly"><b>Real-time ride tracking</b><span>Google Maps shows the driver&#x27;s live position, pickup points and route, and both sides confirm pickups and drop-offs in the app.</span></div></li><li><button class="dot" type="button" aria-label="Live route changes">04</button><div class="fly"><b>Live route changes</b><span>Drivers can change stops during a trip. The server works out the new route, and riders accept or reject any detour.</span></div></li><li><button class="dot" type="button" aria-label="Learned route suggestions">05</button><div class="fly"><b>Learned route suggestions</b><span>The app learns each user&#x27;s commute pattern and suggests routes and pickup points. Users can turn this learning off.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa wallet and payouts">06</button><div class="fly"><b>M-Pesa wallet and payouts</b><span>Riders top up a wallet by M-Pesa STK push. Fares settle to drivers, who request payouts that admins process.</span></div></li><li><button class="dot" type="button" aria-label="Safety and admin controls">07</button><div class="fly"><b>Safety and admin controls</b><span>Riders can send an SOS and share a live trip link. Admins handle incidents, complaints, refunds, driver no-shows and suspensions.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/parzo.jpg" alt="Parzo home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show Parzo"><span>Parzo</span></button>
+          <div class="slice-body">
+            <span class="role">Founder and developer</span>
+            <h3>Parzo</h3>
+            <p>A cost-sharing marketplace. Hosts list slots on memberships, bulk orders and imports. Parzo holds the payment until delivery is confirmed.</p>
+            <ul class="built"><li>Website</li><li>App</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Flutter, Firebase, Next.js, React, Tailwind CSS</p>
+            <a class="visit" href="https://parzoapp.com" target="_blank" rel="noopener">Visit parzoapp.com</a>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.parzo.app" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/ke/app/parzo-collective-buy/id6761081146" target="_blank" rel="noopener">App Store</a></div>
+          </div>
+          <aside class="kf" aria-label="Parzo key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Group buying with live pricing">01</button><div class="fly"><b>Group buying with live pricing</b><span>Group baskets recalculate from live supplier prices and work out how many members are needed before a deal can go ahead.</span></div></li><li><button class="dot" type="button" aria-label="AI listing images and titles">02</button><div class="fly"><b>AI listing images and titles</b><span>Hosts generate product images with a FLUX image model, and Gemini suggests listing titles and the size of each share.</span></div></li><li><button class="dot" type="button" aria-label="Supermarket price checks">03</button><div class="fly"><b>Supermarket price checks</b><span>Listings are compared with Carrefour, Naivas and Quickmart prices, and overpriced listings are flagged for admin review.</span></div></li><li><button class="dot" type="button" aria-label="ParzoGuard buyer protection">04</button><div class="fly"><b>ParzoGuard buyer protection</b><span>Payments are held until buyers confirm delivery, with evidence uploads and undo windows, and the host is paid only after that.</span></div></li><li><button class="dot" type="button" aria-label="Multiple payment providers">05</button><div class="fly"><b>Multiple payment providers</b><span>Admins switch between M-Pesa, Pesapal, DPO and Peach payment providers, and a scheduled job reconciles M-Pesa charges.</span></div></li><li><button class="dot" type="button" aria-label="Shared delivery runs">06</button><div class="fly"><b>Shared delivery runs</b><span>Members join a delivery run and get a delivery quote based on courier day rates that admins set.</span></div></li><li><button class="dot" type="button" aria-label="Trust and safety console">07</button><div class="fly"><b>Trust and safety console</b><span>Disputes, refunds, ratings and reputation scores go to an admin console, where staff review reports and suspend or block users.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/wallart.jpg" alt="Wallart Kenya home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show Wallart Kenya"><span>Wallart Kenya</span></button>
+          <div class="slice-body">
+            <span class="role">Founder and developer</span>
+            <h3>Wallart Kenya</h3>
+            <p>Canvas prints, neon signs and wallpaper made and delivered in Nairobi within 48 hours. Shoppers browse almost 400 products, filter and search the catalogue, and get a price before they order.</p>
+            <ul class="built"><li>Website</li><li>Online shop</li><li>Price calculator</li></ul>
+            <p class="stack-line">Built with Next.js, React, TypeScript, Shopify, Vercel</p>
+            <a class="visit" href="https://wallartkenya.co.ke" target="_blank" rel="noopener">Visit wallartkenya.co.ke</a>
+          </div>
+          <aside class="kf" aria-label="Wallart Kenya key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Static catalogue on a CDN">01</button><div class="fly"><b>Static catalogue on a CDN</b><span>399 products in 55 collections are built as static pages and served from Vercel&#x27;s CDN without any server functions.</span></div></li><li><button class="dot" type="button" aria-label="In-browser search and filters">02</button><div class="fly"><b>In-browser search and filters</b><span>Collection filters, sorting, pagination and search run in the visitor&#x27;s browser against a saved copy of the catalogue.</span></div></li><li><button class="dot" type="button" aria-label="Size and frame options">03</button><div class="fly"><b>Size and frame options</b><span>Each artwork lists size and frame options with a price in Kenyan shillings for each one.</span></div></li><li><button class="dot" type="button" aria-label="Custom prints and price calculator">04</button><div class="fly"><b>Custom prints and price calculator</b><span>Customers upload their own image for printing and get a price from a calculator, both through embedded forms.</span></div></li><li><button class="dot" type="button" aria-label="Wishlist and product comparison">05</button><div class="fly"><b>Wishlist and product comparison</b><span>Shoppers save artworks to a wishlist, compare products side by side, and see what they viewed recently.</span></div></li><li><button class="dot" type="button" aria-label="Project gallery and lookbook">06</button><div class="fly"><b>Project gallery and lookbook</b><span>A gallery of completed client projects and a lookbook show framed work already installed for customers.</span></div></li><li><button class="dot" type="button" aria-label="Enquiry-based ordering">07</button><div class="fly"><b>Enquiry-based ordering</b><span>The bag is kept in the visitor&#x27;s browser, and checkout sends an enquiry so the team can confirm availability, delivery and payment directly.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/arabesque.jpg" alt="Arabesque Kenya home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show Arabesque Kenya"><span>Arabesque Kenya</span></button>
+          <div class="slice-body">
+            <span class="role">Founder and developer</span>
+            <h3>Arabesque Kenya</h3>
+            <p>Islamic wall art and Arabic calligraphy, sold online in Kenya and Tanzania since 2016, with free delivery and free mounting on larger orders.</p>
+            <ul class="built"><li>Online shop</li><li>Price calculator</li></ul>
+            <p class="stack-line">Built with Shopify</p>
+            <a class="visit" href="https://www.arabesque.co.ke" target="_blank" rel="noopener">Visit arabesque.co.ke</a>
+          </div>
+          <aside class="kf" aria-label="Arabesque Kenya key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Islamic art catalogue">01</button><div class="fly"><b>Islamic art catalogue</b><span>Shoppers browse Islamic canvas art in sets of one to five panels, plus a separate range of metallic art.</span></div></li><li><button class="dot" type="button" aria-label="Custom-size price calculators">02</button><div class="fly"><b>Custom-size price calculators</b><span>Automatic price calculators give custom-size quotes for Kenya, Uganda and Tanzania.</span></div></li><li><button class="dot" type="button" aria-label="48-hour production and delivery">03</button><div class="fly"><b>48-hour production and delivery</b><span>Orders are produced and delivered within 48 hours, with free delivery across the country.</span></div></li><li><button class="dot" type="button" aria-label="Photo approval before delivery">04</button><div class="fly"><b>Photo approval before delivery</b><span>Customers get a photo of the finished piece to approve before it is delivered.</span></div></li><li><button class="dot" type="button" aria-label="Professional mounting">05</button><div class="fly"><b>Professional mounting</b><span>Free professional mounting is included for orders above a set value and for bulk orders, in supported areas.</span></div></li><li><button class="dot" type="button" aria-label="Accounts, wishlist and checkout">06</button><div class="fly"><b>Accounts, wishlist and checkout</b><span>Shoppers register, save items to a wishlist and pay through Shopify checkout. Newsletter subscribers get a discount on their next order.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/chamaclub.jpg" alt="ChamaClub home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show ChamaClub"><span>ChamaClub</span></button>
+          <div class="slice-body">
+            <h3>ChamaClub</h3>
+            <p>One shared record for a savings group: contributions, loans, investments, meetings and votes, with roles for each member.</p>
+            <ul class="built"><li>Website</li><li>App</li><li>Member portal</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Flutter, Firebase, React, Vite, TypeScript</p>
+            <a class="visit" href="https://chamaclub.com" target="_blank" rel="noopener">Visit chamaclub.com</a>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.ujakazi.chama_os" target="_blank" rel="noopener">Google Play</a><span class="pending">App Store: in development and compliance review</span></div>
+          </div>
+          <aside class="kf" aria-label="ChamaClub key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="All your chamas in one view">01</button><div class="fly"><b>All your chamas in one view</b><span>Members manage every chama they belong to, see their combined position across all of them, and find public chamas to join.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa contribution evidence">02</button><div class="fly"><b>M-Pesa contribution evidence</b><span>Members paste their M-Pesa confirmation message, or let the app read it on Android. Balances change only after the treasurer confirms the payment.</span></div></li><li><button class="dot" type="button" aria-label="Merry-go-round rotation">03</button><div class="fly"><b>Merry-go-round rotation</b><span>The app records each round&#x27;s pot, recipient and place in the rotation, and the group can pause the rotation.</span></div></li><li><button class="dot" type="button" aria-label="Loans with guarantors">04</button><div class="fly"><b>Loans with guarantors</b><span>Members request loans within group rules and limits and name the guarantors the constitution requires. Each request then goes to a member vote.</span></div></li><li><button class="dot" type="button" aria-label="Votes and governance">05</button><div class="fly"><b>Votes and governance</b><span>Loans, investments, penalties and leadership changes go through recorded votes. Each chama also sets its own rule for approving new members.</span></div></li><li><button class="dot" type="button" aria-label="Double-entry accounting">06</button><div class="fly"><b>Double-entry accounting</b><span>Transactions are posted to a double-entry ledger with reconciliation checks, and members can download accounting exports and PDF reports.</span></div></li><li><button class="dot" type="button" aria-label="Web portal and admin console">07</button><div class="fly"><b>Web portal and admin console</b><span>Members sign in to a web portal by scanning a QR code with the app. Admins oversee groups, billing and SMS credits.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/sourcedcare.jpg" alt="SourcedCare home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show SourcedCare"><span>SourcedCare</span></button>
+          <div class="slice-body">
+            <h3>SourcedCare</h3>
+            <p>Home care booking in Nairobi. Families book vetted nurses, rehabilitation professionals and caregivers, pay a deposit by M-Pesa and follow the visit live.</p>
+            <ul class="built"><li>Website</li><li>Patient app</li><li>Provider app</li><li>Admin console</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Flutter, Firebase, Cloud Functions in TypeScript, React, Refine, Vite</p>
+            <a class="visit" href="https://sourced-care.com" target="_blank" rel="noopener">Visit sourced-care.com</a>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.sourcedcare.patient" target="_blank" rel="noopener">Patient app on Google Play</a><a href="https://play.google.com/store/apps/details?id=com.sourcedcare.provider" target="_blank" rel="noopener">Provider app on Google Play</a><span class="pending">App Store: in development and compliance review</span></div>
+          </div>
+          <aside class="kf" aria-label="SourcedCare key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Home care bookings">01</button><div class="fly"><b>Home care bookings</b><span>Patients book nurses, caregivers and recovery massage for a chosen time and place, and can reschedule or cancel.</span></div></li><li><button class="dot" type="button" aria-label="Provider credential vetting">02</button><div class="fly"><b>Provider credential vetting</b><span>Professionals upload identity and clinical documents to private storage, and admins review them before the profile goes live.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa deposits and payouts">03</button><div class="fly"><b>M-Pesa deposits and payouts</b><span>Patients pay a 50% deposit by M-Pesa. The provider&#x27;s share is released for payout 24 hours after the visit.</span></div></li><li><button class="dot" type="button" aria-label="Live journey tracking">04</button><div class="fly"><b>Live journey tracking</b><span>Patients follow the professional&#x27;s location on a map while they travel to the visit.</span></div></li><li><button class="dot" type="button" aria-label="Chat and booking alerts">05</button><div class="fly"><b>Chat and booking alerts</b><span>Patients and providers chat and share photos, and push notifications go out at every change in booking status.</span></div></li><li><button class="dot" type="button" aria-label="Ratings and reviews">06</button><div class="fly"><b>Ratings and reviews</b><span>Patients review each visit, and the provider&#x27;s rating updates automatically when a review is added, changed or removed.</span></div></li><li><button class="dot" type="button" aria-label="Admin console">07</button><div class="fly"><b>Admin console</b><span>Staff with set roles suspend accounts, send targeted messages, check analytics and audit logs, and mark payouts as paid.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/kodia.jpg" alt="Kodia home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show Kodia"><span>Kodia</span></button>
+          <div class="slice-body">
+            <h3>Kodia</h3>
+            <p>A rent app for tenants in Kenya. Tenants keep a record of every rent payment, and Rent Cover pays the landlord on time in a short month.</p>
+            <ul class="built"><li>Website</li><li>App</li><li>Admin console</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Flutter, Firebase, Cloud Functions in TypeScript, HTML, Vercel</p>
+            <a class="visit" href="https://kodia.co.ke" target="_blank" rel="noopener">Visit kodia.co.ke</a>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=ke.co.kodia.app" target="_blank" rel="noopener">Google Play</a><span class="pending">App Store: in development and compliance review</span></div>
+          </div>
+          <aside class="kf" aria-label="Kodia key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Rent records">01</button><div class="fly"><b>Rent records</b><span>Tenants add their rental and record each payment by Paybill, till or M-Pesa receipt, so they can see what is still owed.</span></div></li><li><button class="dot" type="button" aria-label="Tenant-owned rent history">02</button><div class="fly"><b>Tenant-owned rent history</b><span>Each recorded payment adds to a rent history that belongs to the tenant. Landlords do not need an account.</span></div></li><li><button class="dot" type="button" aria-label="Rent Cover (launching soon)">03</button><div class="fly"><b>Rent Cover (launching soon)</b><span>Tenants apply to cover this month&#x27;s shortfall, up to a set limit, and repay it with the rent payments that follow.</span></div></li><li><button class="dot" type="button" aria-label="Admin cover decisions">04</button><div class="fly"><b>Admin cover decisions</b><span>Admins approve or decline cover applications, record payments sent to landlords, and send SMS confirmations to tenants.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa payments (launching soon)">05</button><div class="fly"><b>M-Pesa payments (launching soon)</b><span>Rent, subscription and cover repayments use M-Pesa STK push, and incoming payment webhooks are checked against a secret token.</span></div></li><li><button class="dot" type="button" aria-label="SMS sign-in">06</button><div class="fly"><b>SMS sign-in</b><span>Tenants sign in with a Safaricom number and an SMS code. Admins can edit the list of accepted number prefixes.</span></div></li><li><button class="dot" type="button" aria-label="Feature switches">07</button><div class="fly"><b>Feature switches</b><span>Admins turn payments, the subscription and Rent Cover on or off for everyone or only for beta testers.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/kenyantesters.jpg" alt="Kenyan Testers home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show Kenyan Testers"><span>Kenyan Testers</span></button>
+          <div class="slice-body">
+            <h3>Kenyan Testers</h3>
+            <p>Testers in Kenya check your app or website on real devices. You get a report with the steps, the device and screenshots, and you pay by M-Pesa.</p>
+            <ul class="built"><li>Website</li><li>Backend</li></ul>
+            <p class="stack-line">Built with Next.js, React, TypeScript, Firebase</p>
+            <a class="visit" href="https://kenyantesters.com" target="_blank" rel="noopener">Visit kenyantesters.com</a>
+          </div>
+          <aside class="kf" aria-label="Kenyan Testers key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Test ordering">01</button><div class="fly"><b>Test ordering</b><span>Customers submit an app, website or desktop product, describe the journeys to test, and choose the testing depth and number of testers.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa and card payments">02</button><div class="fly"><b>M-Pesa and card payments</b><span>Customers pay by M-Pesa STK push or by card through Paystack. Prices in US dollars are converted to Kenyan shillings at a stored rate.</span></div></li><li><button class="dot" type="button" aria-label="Automatic tester assignment">03</button><div class="fly"><b>Automatic tester assignment</b><span>Each new order is open to testers for 30 minutes, then the system assigns testers in turn to fill the remaining places.</span></div></li><li><button class="dot" type="button" aria-label="Evidence-based reports">04</button><div class="fly"><b>Evidence-based reports</b><span>Testers log findings with steps to reproduce them and screen recordings. Admins review the findings and publish a report for the customer.</span></div></li><li><button class="dot" type="button" aria-label="Fraud and risk checks">05</button><div class="fly"><b>Fraud and risk checks</b><span>Device fingerprints and risk cases flag duplicate or suspicious tester accounts before any payout is released.</span></div></li><li><button class="dot" type="button" aria-label="M-Pesa tester payouts">06</button><div class="fly"><b>M-Pesa tester payouts</b><span>Testers are paid through M-Pesa B2C after the report is published and their risk checks pass.</span></div></li><li><button class="dot" type="button" aria-label="Chat moderation">07</button><div class="fly"><b>Chat moderation</b><span>Project chat scans messages for phone numbers, emails and social media handles so that work stays on the platform.</span></div></li></ol></aside>
+        </article>
+        <article class="slice">
+          <img src="../assets/imani.jpg" alt="Imani Events home page" loading="lazy">
+          <button class="slice-tab" aria-label="Show Imani Events"><span>Imani Events</span></button>
+          <div class="slice-body">
+            <h3>Imani Events</h3>
+            <p>Event planning and decor in Nairobi, with an online catalogue that totals your picks before you send an enquiry.</p>
+            <ul class="built"><li>Website</li><li>Backend</li></ul>
+            <p class="stack-line">Built with HTML, CSS, JavaScript, Vercel</p>
+            <a class="visit" href="https://imanievents.com" target="_blank" rel="noopener">Visit imanievents.com</a>
+          </div>
+          <aside class="kf" aria-label="Imani Events key features"><h4>Key features</h4><ol><li><button class="dot" type="button" aria-label="Online decor catalogue">01</button><div class="fly"><b>Online decor catalogue</b><span>About 73 decor items in nine categories, from tents and lighting to backdrops, with search and category filters.</span></div></li><li><button class="dot" type="button" aria-label="Running estimate">02</button><div class="fly"><b>Running estimate</b><span>The total updates as the customer adds items, and estimated labour and transport costs are added on top.</span></div></li><li><button class="dot" type="button" aria-label="PDF quotes">03</button><div class="fly"><b>PDF quotes</b><span>Customers download a branded PDF quote that shows item images, quantities and totals.</span></div></li><li><button class="dot" type="button" aria-label="WhatsApp enquiry">04</button><div class="fly"><b>WhatsApp enquiry</b><span>The customer&#x27;s chosen items and the total are sent to the Imani team as a ready-made WhatsApp message.</span></div></li><li><button class="dot" type="button" aria-label="Supplier price refresh">05</button><div class="fly"><b>Supplier price refresh</b><span>A cloud function reads current prices from supplier websites, and admins choose between item-by-item pricing and the lowest supplier price.</span></div></li><li><button class="dot" type="button" aria-label="Admin costing page">06</button><div class="fly"><b>Admin costing page</b><span>On a password-protected admin page, staff review price changes, manage suppliers that are priced by hand, and check SMS usage.</span></div></li><li><button class="dot" type="button" aria-label="Event gallery">07</button><div class="fly"><b>Event gallery</b><span>A gallery of past events, with category filters and a full-screen photo viewer.</span></div></li></ol></aside>
+        </article>
+      </div>
+      <div class="proof">
+        <div class="proof-head">
+          <h3>More than 15,000 downloads on Google Play.</h3>
+          <p>MamaFua runs on two apps I built. These are their live Play Store listings, so you can check the numbers yourself.</p>
+        </div>
+        <div class="proof-grid">
+          <a class="listing" href="https://play.google.com/store/apps/details?id=com.mamafua.customer" target="_blank" rel="noopener">
+            <div class="listing-shot"><img src="../assets/play-mamafua.jpg" alt="Google Play listing for MamaFua App showing 10K+ downloads" width="1600" height="577" loading="lazy"></div>
+            <div class="listing-cap"><b>MamaFua App, 10K+ downloads</b><span>Open on Google Play</span></div>
+          </a>
+          <a class="listing" href="https://play.google.com/store/apps/details?id=com.mamafua.vendor" target="_blank" rel="noopener">
+            <div class="listing-shot"><img src="../assets/play-mamafua-business.jpg" alt="Google Play listing for Mama Fua Business showing 5K+ downloads" width="1600" height="577" loading="lazy"></div>
+            <div class="listing-cap"><b>Mama Fua Business, 5K+ downloads</b><span>Open on Google Play</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="stack">
+        <h3>The stack behind these ten products</h3>
+        <dl class="stack-groups">
+          <div><dt>Mobile apps</dt><dd>Flutter and Dart for Android and iOS, with Riverpod or Bloc for state, Shorebird for over-the-air updates and Codemagic for builds.</dd></div>
+          <div><dt>Websites and portals</dt><dd>Next.js, React, Refine, Vite, TypeScript and Tailwind CSS, hosted on Vercel and Firebase Hosting.</dd></div>
+          <div><dt>Backends</dt><dd>Firebase (Firestore, Authentication, Cloud Functions in TypeScript, Storage, Cloud Messaging) and Laravel with PHP.</dd></div>
+          <div><dt>Payments and services</dt><dd>M-Pesa payments, SMS sign-in codes, Google Maps and Places, live location, push notifications and transactional email.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement">
+    <div class="wrap">
+      <p class="scrub">I build with AI tools at every step, from design to testing. That is how one developer ships the app, its website and its backend together, at a price founders can afford.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="why">
+    <div class="wrap">
+      <div class="head">
+        <h2>Why I cost less, and what else you get.</h2>
+        <p>I build the product myself, I have launched businesses of my own, and I have spent years auditing systems for weaknesses.</p>
+      </div>
+      <div class="mk-grid three">
+        <article class="mk">
+          <h3>AI keeps the cost down</h3>
+          <p>I use AI to speed up design, coding and testing. That cuts the time a build takes, and the time I bill, for the first release and for maintenance after it.</p>
+        </article>
+        <article class="mk">
+          <h3>A founder's view of your product</h3>
+          <p>I have launched five businesses of my own. I can advise you on the launch, on whether the product fits its market and on design choices, before you spend money on the wrong features.</p>
+        </article>
+        <article class="mk">
+          <h3>Controls from an auditor</h3>
+          <p>I also work as an Information Systems Auditor. I build in the controls that protect you: who can see and change what, how payments and records are checked, and the business rules that stop fraud and errors.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="process">
+    <div class="wrap">
+      <div class="head">
+        <h2>How a build goes, from idea to launch.</h2>
+        <p>I take a product the whole way, not only the code. You can bring me in at any step, or hand me all of it.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Shape the idea</h3>
+          <p>We work out who the product is for, what the first release must do and what can wait.</p>
+        </li>
+        <li>
+          <h3>Company and M-Pesa registration <span class="tag">Kenya</span></h3>
+          <p>I guide you through registering the company and through Safaricom's Daraja process to take M-Pesa payments in your own name.</p>
+        </li>
+        <li>
+          <h3>Design and branding preview</h3>
+          <p>You see the brand, the website and the app screens before any code is written, and we change them until they are right.</p>
+        </li>
+        <li>
+          <h3>Infrastructure setup</h3>
+          <p>Cloud accounts, domain, business email, database, storage and hosting, all set up in your name so you own them.</p>
+        </li>
+        <li>
+          <h3>Development</h3>
+          <p>The mobile app, the website and the backend with its admin portal, built together so they share one set of data and rules, and connected to any system you already run.</p>
+        </li>
+        <li>
+          <h3>Payments</h3>
+          <p>Peach Payments, Paystack, DPO, Pesapal or whichever provider you already use, plus mobile money such as M-Pesa. Google Play and Apple in-app payments where the stores require them.</p>
+        </li>
+        <li>
+          <h3>SMS, email and notifications</h3>
+          <p>SMS sign-in codes and alerts, transactional email and push notifications, wired to the backend.</p>
+        </li>
+        <li>
+          <h3>Deployment on cloud infrastructure</h3>
+          <p>The backend and website go live on cloud hosting, with backups and monitoring in place.</p>
+        </li>
+        <li>
+          <h3>App Store and Play Store</h3>
+          <p>Developer account registration, including an international D-U-N-S number for your company where Apple or Google asks for one, then store listings, review and release.</p>
+        </li>
+        <li>
+          <h3>Launch and social media</h3>
+          <p>Social accounts set up for launch, then posting and customer outreach automated, as described below.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="chapter" id="marketing">
+    <div class="wrap">
+      <div class="head">
+        <h2>Once it is live, I can automate the marketing too.</h2>
+        <p>I run my own marketing pipeline. It makes the posts, publishes them on a schedule, finds people who need the product and reports back every evening. Today it runs seven brands across more than fifteen accounts, and I can set the same up for your product.</p>
+      </div>
+      <div class="mk-grid">
+        <article class="mk">
+          <h3>Content in each brand's voice</h3>
+          <p>Short video ads cut from real footage with a voice-over, posters, image posts and carousels, each with its own caption. Every brand keeps its own tone and its own facts.</p>
+        </article>
+        <article class="mk">
+          <h3>Posting on schedule</h3>
+          <p>TikTok, Instagram, X and WhatsApp groups. Each post is checked after it goes out, and a post that failed is retried until it is up.</p>
+        </article>
+        <article class="mk">
+          <h3>Finding customers</h3>
+          <p>It looks for people asking for what the brand offers and replies to them, for example app makers looking for testers on X and TikTok. Daily limits stop it from spamming or replying twice in one conversation.</p>
+        </article>
+        <article class="mk">
+          <h3>A report every evening</h3>
+          <p>What went out on each account, with views, likes, comments and follower changes, sent to WhatsApp as one page. It also studies the top accounts in each brand's line of work and feeds what works into the next batch.</p>
+        </article>
+      </div>
+      <div class="accounts">
+        <h3>Some of the accounts it runs</h3>
+        <div class="acc-list">
+          <a href="https://www.instagram.com/wallartkenya/" target="_blank" rel="noopener">@wallartkenya<small>Instagram</small></a>
+          <a href="https://x.com/WallartKenya" target="_blank" rel="noopener">@WallartKenya<small>X</small></a>
+          <a href="https://www.instagram.com/ujakazi/" target="_blank" rel="noopener">@ujakazi<small>Instagram, MamaFua</small></a>
+          <a href="https://www.tiktok.com/@workryde8" target="_blank" rel="noopener">@workryde8<small>TikTok, WorkRyde</small></a>
+          <a href="https://x.com/WorkRydeApp" target="_blank" rel="noopener">@WorkRydeApp<small>X</small></a>
+          <a href="https://x.com/RealUserTests" target="_blank" rel="noopener">@RealUserTests<small>X</small></a>
+          <a href="https://www.tiktok.com/@real.user.tests" target="_blank" rel="noopener">@real.user.tests<small>TikTok</small></a>
+          <a href="https://www.tiktok.com/@imani_eventsdecor" target="_blank" rel="noopener">@imani_eventsdecor<small>TikTok, Imani Events</small></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="founder">
+    <div class="wrap pin-grid">
+      <div class="pin-left">
+        <h2>Or bring me in as your technical founder.</h2>
+        <p>If you would rather share ownership than pay the full cost in cash, I can take equity in the product and lower the cash price. We agree the numbers together before any work starts.</p>
+        <a class="btn btn-primary" href="#contact">Talk about equity</a>
+      </div>
+      <div class="terms">
+        <article class="term dark">
+          <h3>Equity never goes above 25%</h3>
+          <p>We agree the exact share before any work starts. The most I will take in any product is 25%.</p>
+        </article>
+        <article class="term">
+          <h3>Only for builds that include an app</h3>
+          <p>Equity works for builds that include an app. A website on its own is a cash build.</p>
+        </article>
+        <article class="term">
+          <h3>The timeline does not change</h3>
+          <p>A founder build takes the same time as a cash build.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact chapter" id="contact">
+    <div class="wrap">
+      <h2>Tell me what you want built.</h2>
+      <p>Reply to my proposal with a short description of the app or website. I will come back with questions, a price and a start date.</p>
+      <div class="hero-actions">
+        <a class="btn btn-maize" href="#work">Look at the work</a>
+        <a class="btn btn-ghost-light" href="https://github.com/Geozstevenzz" target="_blank" rel="noopener">Open my GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>George Ndirangu, full stack developer, Kenya. 10 years of experience.<br>Parzo Limited, Kenya, PVT-L51DMMY3</span>
+    <nav aria-label="Projects">
+      <a href="https://mamafua.co.ke">MamaFua</a><a href="https://workryde.com">WorkRyde</a><a href="https://parzoapp.com">Parzo</a><a href="https://chamaclub.com">ChamaClub</a><a href="https://kenyantesters.com">Kenyan Testers</a><a href="https://imanievents.com">Imani Events</a><a href="https://sourced-care.com">SourcedCare</a><a href="https://kodia.co.ke">Kodia</a><a href="https://wallartkenya.co.ke">Wallart Kenya</a><a href="https://www.arabesque.co.ke">Arabesque Kenya</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  // accordion: works without GSAP
+  var slices=[].slice.call(document.querySelectorAll('.slice'));
+  function open(s){slices.forEach(function(x){x.classList.toggle('is-open',x===s)})}
+  slices.forEach(function(s){
+    s.addEventListener('mouseenter',function(){if(window.matchMedia('(hover:hover) and (min-width:861px)').matches)open(s)});
+    s.addEventListener('click',function(){open(s)});
+    s.querySelector('.slice-tab').addEventListener('focus',function(){open(s)});
+  });
+
+
+  // key features rail: hover or tap a number to show the feature
+  [].slice.call(document.querySelectorAll('.kf')).forEach(function(k){
+    var lis=[].slice.call(k.querySelectorAll('li'));
+    function show(li){lis.forEach(function(x){x.classList.toggle('on',x===li)})}
+    lis.forEach(function(li){
+      var b=li.querySelector('.dot');
+      b.addEventListener('mouseenter',function(){show(li)});
+      b.addEventListener('focus',function(){show(li)});
+      b.addEventListener('click',function(e){e.stopPropagation();show(li.classList.contains('on')?null:li)});
+    });
+    k.addEventListener('mouseleave',function(){show(null)});
+  });
+  if(!window.gsap||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  // one orchestrated page-load moment
+  var tl=gsap.timeline({defaults:{ease:'power4.out'}});
+  tl.from('.hero h1 .line > span',{yPercent:110,duration:1.1,stagger:.12})
+    .from('.hero-copy > *',{y:24,opacity:0,duration:.8,stagger:.1},'-=.6')
+    .from('.frame',{y:80,opacity:0,rotate:0,duration:1.2,stagger:.12},'-=1');
+
+  // marquee
+  var track=document.querySelector('.marquee-track');
+  track.innerHTML+=track.innerHTML;
+  gsap.to(track,{xPercent:-50,duration:32,ease:'none',repeat:-1});
+
+  // scrubbing text reveal
+  var p=document.querySelector('.scrub');
+  p.setAttribute('aria-label',p.textContent);
+  p.innerHTML=p.textContent.split(' ').map(function(w){return '<span aria-hidden="true">'+w+'</span>'}).join(' ');
+  gsap.fromTo(p.children,{opacity:.1},{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:p,start:'top 80%',end:'bottom 45%',scrub:true}});
+
+  // pinned split with scale and fade on the scrolling terms
+  var mm=gsap.matchMedia();
+  mm.add('(min-width:861px)',function(){
+    ScrollTrigger.create({trigger:'.pin-grid',start:'top 110px',end:function(){return '+='+(document.querySelector('.terms').offsetHeight-document.querySelector('.pin-left').offsetHeight)},pin:'.pin-left',pinSpacing:false});
+    gsap.utils.toArray('.term').forEach(function(t){
+      gsap.fromTo(t,{scale:.88,opacity:.35},{scale:1,opacity:1,ease:'none',scrollTrigger:{trigger:t,start:'top 95%',end:'top 55%',scrub:true}});
+    });
+  });
+  window.addEventListener('load',function(){ScrollTrigger.refresh()});
+})();
+</script>
+<script>
+(function(){var n=document.querySelector('.nav'),last=window.scrollY;
+window.addEventListener('scroll',function(){var y=window.scrollY;
+if(y<80||y<last-4)n.classList.remove('nav-hidden');else if(y>last+4)n.classList.add('nav-hidden');
+last=y;},{passive:true});
+n.addEventListener('click',function(e){if(e.target.closest('a'))setTimeout(function(){n.classList.add('nav-hidden')},700)});})();
+</script>
+</body>
+</html>
