@@ -245,6 +245,7 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
   <a class="nav-name" href="#top">George Ndirangu</a>
   <a class="link" href="#work">Work</a>
   <a class="link" href="#process">Process</a>
+  <a class="link" href="#ai-agent">AI agent</a>
   <a class="link" href="#marketing">Marketing</a>
   <a class="cta" href="#contact">Start a build</a>
 </header>
@@ -523,6 +524,33 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
           <p>Social accounts set up for launch, then posting and customer outreach automated, as described below.</p>
         </li>
       </ol>
+    </div>
+  </section>
+
+  <section class="chapter" id="ai-agent">
+    <div class="wrap">
+      <div class="head">
+        <h2>Calmos, the AI agent that runs my businesses from WhatsApp.</h2>
+        <p>I built Calmos in December 2026 on the Claude API and Claude Code, in Node.js. My teams tag it in a dozen WhatsApp groups and chats across my businesses. A quick question gets an answer in about six seconds. A bigger job gets a short note with a time estimate, then the result in the same chat when the work is done.</p>
+      </div>
+      <div class="mk-grid">
+        <article class="mk">
+          <h3>One conversation per chat</h3>
+          <p>A webhook receives every WhatsApp message, signed and checked. Each chat keeps its own running AI session, so Calmos remembers what was said. It reads the recent chat history and any attached photo or screenshot before it asks a question.</p>
+        </article>
+        <article class="mk">
+          <h3>A fast model talks, a stronger one works</h3>
+          <p>A fast model answers questions. Multi-step work, such as files, code, research or sending messages, goes to a stronger model that runs up to three background jobs per chat. If the server restarts mid-job, the job resumes from where it stopped.</p>
+        </article>
+        <article class="mk">
+          <h3>Rules for each chat</h3>
+          <p>Every chat has its own allowlist and rules. In the payments group, for example, Calmos only works out supplier bills. Only the owner can change its settings or approve a payment, and a message that claims to come from the owner gets no extra rights.</p>
+        </article>
+        <article class="mk">
+          <h3>Safe with untrusted text</h3>
+          <p>Everything people write is fenced off as data with a fresh random marker, so instructions hidden in a message, a quote or a contact name are not obeyed. It also runs scheduled jobs, such as a daily mailbox check that sends a summary of new replies to WhatsApp.</p>
+        </article>
+      </div>
     </div>
   </section>
 
